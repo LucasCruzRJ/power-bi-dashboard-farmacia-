@@ -2,7 +2,7 @@
 
 Dashboard de vendas de uma empresa fictícia do setor farmacêutico, construído no Power BI Desktop, cobrindo todo o fluxo de um projeto de análise de dados: ETL, modelagem, cálculos e visualização.
 
-🔗 [Veja o dashboard ao vivo](https://app.powerbi.com/view?r=eyJrIjoiOWY3OGMzZjUtZmJhZi00YmE0LTkwNGQtOTc1OWI5NDc3ZWQ0IiwidCI6IjU4OTRiODQxLThiNTktNDU0Yi04YTI2LTY0OGU3OWNmMTk5NyJ9)
+🔗 [Link para o dashboard](https://app.powerbi.com/view?r=eyJrIjoiOWY3OGMzZjUtZmJhZi00YmE0LTkwNGQtOTc1OWI5NDc3ZWQ0IiwidCI6IjU4OTRiODQxLThiNTktNDU0Yi04YTI2LTY0OGU3OWNmMTk5NyJ9)
 
 ## Prints
 
